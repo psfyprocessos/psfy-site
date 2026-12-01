@@ -201,7 +201,7 @@
   .regra { font-size: 17px; line-height: 1.65; max-width: 640px; margin-bottom: 28px; }
   .regra strong { color: var(--titulo); }
 
-  .contadores { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 28px; }
+  .contadores { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
   .contador {
     background: var(--superficie); border-radius: var(--raio); padding: 20px 14px; text-align: center;
   }
@@ -211,24 +211,7 @@
   }
   .contador .rotulo { font-size: 13px; color: var(--suave); font-weight: 500; }
 
-  .quadro { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
-  .coluna {
-    background: var(--superficie); border-radius: var(--raio); padding: 16px; min-height: 140px;
-  }
-  .coluna h4 {
-    font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase;
-    color: var(--suave); margin-bottom: 12px; display: flex; justify-content: space-between;
-  }
-  .lote {
-    border: 1.5px solid var(--borda); border-radius: 10px; padding: 10px 12px; margin-bottom: 8px;
-    font-size: 14px; font-weight: 600; color: var(--titulo);
-    display: flex; justify-content: space-between; align-items: center; gap: 8px;
-  }
-  .lote small { font-weight: 500; color: var(--suave); font-size: 12px; white-space: nowrap; }
-  .coluna.entregue .lote { border-color: var(--verde-claro); }
-  .vazio { font-size: 13px; color: var(--suave); line-height: 1.5; }
 
-  .nota { margin-top: 18px; font-size: 13px; color: var(--suave); line-height: 1.55; }
 
   /* ============ CTA ============ */
   .cta { text-align: center; padding-top: 20px; padding-bottom: 60px; }
@@ -261,8 +244,6 @@
     .contadores { grid-template-columns: 1fr 1fr 1fr; gap: 8px; }
     .contador { padding: 14px 6px; }
     .contador .rotulo { font-size: 11.5px; }
-    .quadro { grid-template-columns: 1fr; }
-    .coluna { min-height: 0; }
   }
 
   @media (prefers-reduced-motion: reduce) {
@@ -351,21 +332,13 @@
   <div class="campanha">
     <div class="eyebrow">Campanha de Natal</div>
     <h2 id="campanha-titulo">Cada contrato vira 3 brinquedos</h2>
-    <p class="regra" id="campanha-regra">Todo contrato fechado com a PSFY até <strong>24 de dezembro</strong> vira <strong>3 brinquedos doados</strong> para crianças em Curitiba. E como a gente pratica o que vende, as doações também andam num processo, e você acompanha cada uma aqui.</p>
+    <p class="regra" id="campanha-regra">Todo contrato fechado com a PSFY até <strong>24 de dezembro</strong> vira <strong>3 brinquedos doados</strong> para crianças em Curitiba. O placar abaixo mostra quantos contratos já viraram brinquedo.</p>
 
     <div class="contadores">
       <div class="contador"><div class="valor" id="n-contratos">0</div><div class="rotulo">contratos</div></div>
       <div class="contador"><div class="valor" id="n-brinquedos">0</div><div class="rotulo">brinquedos</div></div>
       <div class="contador"><div class="valor" id="n-entregues">0</div><div class="rotulo">já entregues</div></div>
     </div>
-
-    <div class="quadro">
-      <div class="coluna" data-fase="assinado"><h4>Contrato fechado <span></span></h4></div>
-      <div class="coluna" data-fase="comprado"><h4>Brinquedos comprados <span></span></h4></div>
-      <div class="coluna entregue" data-fase="entregue"><h4>Entregue na doação <span></span></h4></div>
-    </div>
-
-    <p class="nota">Os contratos aparecem sem o nome do cliente. A doação é feita pela PSFY e não muda em nada o valor do contrato.</p>
   </div>
 </section>
 
@@ -404,29 +377,6 @@ var FIM_CAMPANHA = new Date('2026-12-25T00:00:00-03:00');
   document.getElementById('n-contratos').textContent = total;
   document.getElementById('n-brinquedos').textContent = total * BRINQUEDOS_POR_CONTRATO;
   document.getElementById('n-entregues').textContent = entregues * BRINQUEDOS_POR_CONTRATO;
-
-  var colunas = document.querySelectorAll('.quadro .coluna');
-  colunas.forEach(function (coluna) {
-    var fase = coluna.getAttribute('data-fase');
-    var qtd = 0;
-    CONTRATOS.forEach(function (c, i) {
-      if (c.fase !== fase) return;
-      qtd++;
-      var lote = document.createElement('div');
-      lote.className = 'lote';
-      lote.innerHTML = 'Contrato ' + (i + 1) + ' <small>' + BRINQUEDOS_POR_CONTRATO + ' brinquedos</small>';
-      coluna.appendChild(lote);
-    });
-    coluna.querySelector('h4 span').textContent = qtd;
-    if (qtd === 0) {
-      var vazio = document.createElement('p');
-      vazio.className = 'vazio';
-      vazio.textContent = fase === 'assinado' && total === 0
-        ? 'O primeiro lote de brinquedos sai com o primeiro contrato.'
-        : 'Nenhum lote nesta fase.';
-      coluna.appendChild(vazio);
-    }
-  });
 
   // Depois do dia 24 a página vira agradecimento, sem ninguém precisar lembrar de trocar
   if (new Date() >= FIM_CAMPANHA) {
