@@ -894,6 +894,191 @@
   </div>
 </section>
 
+<!-- ============ NATAL 2026 (bloco inteiro, pode apagar depois do Natal) ============ -->
+<section class="natal-faixa" aria-label="Campanha de Natal da PSFY">
+  <style>
+    .natal-faixa { padding: 36px 0 40px; }
+    .natal-card {
+      max-width: var(--max, 1160px); margin: 0 auto; padding: 0 24px;
+    }
+    .natal-caixa {
+      background: var(--nevoa, #e4efe7); border-radius: 20px; padding: 30px 32px 22px;
+      overflow: hidden;
+    }
+    .natal-topo {
+      display: flex; align-items: flex-end; justify-content: space-between; gap: 18px 28px;
+      flex-wrap: wrap; margin-bottom: 6px;
+    }
+    .natal-eyebrow {
+      font-size: 12px; font-weight: 700; letter-spacing: 0.07em; text-transform: uppercase;
+      color: var(--alerta, #b3392b); margin-bottom: 8px;
+    }
+    .natal-titulo {
+      font-size: clamp(24px, 3vw, 32px); font-weight: 700; letter-spacing: -0.02em;
+      line-height: 1.15; color: var(--titulo, #000); margin-bottom: 6px;
+    }
+    .natal-titulo em { font-weight: 400; color: var(--verde-texto, #336140); }
+    .natal-texto { font-size: 15.5px; line-height: 1.55; color: var(--texto, #2c2c2c); max-width: 560px; }
+    .natal-texto strong { color: var(--titulo, #000); }
+    .natal-botao {
+      display: inline-flex; align-items: center; gap: 8px; white-space: nowrap;
+      padding: 12px 20px; border-radius: 999px; background: var(--verde, #336140); color: #fff;
+      font-size: 14px; font-weight: 500; transition: transform 0.2s, background 0.2s;
+    }
+    .natal-botao:hover { background: var(--verde-esc, #274d33); transform: translateY(-2px); }
+
+    /* trilho com as 6 fases e o trenó */
+    .natal-trilho { position: relative; height: 150px; margin-top: 8px; }
+    .natal-linha {
+      position: absolute; left: 0; right: 0; top: 96px; height: 3px; border-radius: 3px;
+      background: repeating-linear-gradient(90deg, var(--borda-forte, #b9c4b6) 0 10px, transparent 10px 18px);
+    }
+    .natal-rastro {
+      position: absolute; left: 0; top: 96px; height: 3px; width: 0; border-radius: 3px;
+      background: var(--verde, #336140);
+    }
+    .natal-fase {
+      position: absolute; top: 89px; transform: translateX(-50%);
+      display: flex; flex-direction: column; align-items: center; width: 120px; text-align: center;
+    }
+    .natal-ponto {
+      width: 17px; height: 17px; border-radius: 50%; background: var(--superficie, #fff);
+      border: 3px solid var(--borda-forte, #b9c4b6);
+      transition: background 0.3s, border-color 0.3s, transform 0.3s;
+    }
+    .natal-rotulo {
+      margin-top: 10px; font-size: 13px; line-height: 1.25; font-weight: 500;
+      color: var(--suave, #5f655d); transition: color 0.3s;
+    }
+    .natal-rotulo .curto { display: none; }
+    .natal-fase.passou .natal-ponto { background: var(--verde, #336140); border-color: var(--verde, #336140); transform: scale(1.15); }
+    .natal-fase.passou .natal-rotulo { color: var(--titulo, #000); }
+
+    .natal-treno {
+      position: absolute; top: 12px; left: 0; width: 118px; transform: translateX(-50%);
+      pointer-events: none;
+    }
+    .natal-treno svg { width: 100%; height: auto; animation: natal-pulo 0.9s ease-in-out infinite; }
+    @keyframes natal-pulo {
+      0%, 100% { transform: translateY(0) rotate(-1deg); }
+      50% { transform: translateY(-4px) rotate(1deg); }
+    }
+
+    @media (max-width: 720px) {
+      .natal-caixa { padding: 24px 18px 16px; }
+      .natal-botao { width: 100%; justify-content: center; }
+      .natal-trilho { height: 138px; }
+      .natal-linha, .natal-rastro { top: 82px; }
+      .natal-fase { top: 75px; width: 62px; }
+      .natal-rotulo { font-size: 11px; }
+      .natal-rotulo .longo { display: none; }
+      .natal-rotulo .curto { display: inline; }
+      .natal-treno { width: 84px; top: 14px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .natal-treno svg { animation: none; }
+    }
+  </style>
+
+  <div class="natal-card">
+    <div class="natal-caixa">
+      <div class="natal-topo">
+        <div>
+          <p class="natal-eyebrow">Boas festas da PSFY</p>
+          <h2 class="natal-titulo">Até o Papai Noel <em>tem processo</em></h2>
+          <p class="natal-texto">E cada contrato fechado com a PSFY até 24 de dezembro vira <strong>5 brinquedos doados</strong> para crianças em Curitiba.</p>
+        </div>
+        <a class="natal-botao" href="natal.html">Ver o processo e a campanha →</a>
+      </div>
+
+      <div class="natal-trilho" id="natal-trilho" aria-hidden="true">
+        <div class="natal-linha"></div>
+        <div class="natal-rastro" id="natal-rastro"></div>
+
+        <div class="natal-fase" data-pos="7"><span class="natal-ponto"></span><span class="natal-rotulo"><span class="longo">Cartas recebidas</span><span class="curto">Cartas</span></span></div>
+        <div class="natal-fase" data-pos="24"><span class="natal-ponto"></span><span class="natal-rotulo"><span class="longo">Triagem</span><span class="curto">Triagem</span></span></div>
+        <div class="natal-fase" data-pos="41"><span class="natal-ponto"></span><span class="natal-rotulo"><span class="longo">Aprovação da Mamãe Noel</span><span class="curto">Mamãe Noel</span></span></div>
+        <div class="natal-fase" data-pos="58"><span class="natal-ponto"></span><span class="natal-rotulo"><span class="longo">Oficina dos duendes</span><span class="curto">Oficina</span></span></div>
+        <div class="natal-fase" data-pos="75"><span class="natal-ponto"></span><span class="natal-rotulo"><span class="longo">Logística das renas</span><span class="curto">Renas</span></span></div>
+        <div class="natal-fase" data-pos="92"><span class="natal-ponto"></span><span class="natal-rotulo"><span class="longo">Entregue</span><span class="curto">Entregue</span></span></div>
+
+        <!-- trenó com o Papai Noel, desenhado em SVG -->
+        <div class="natal-treno" id="natal-treno">
+          <svg viewBox="0 0 160 100">
+            <!-- saco de presentes -->
+            <path d="M18 60 C10 40 18 18 36 16 C54 14 60 36 54 60 Z" fill="#8a5a3b"/>
+            <path d="M24 22 C30 14 44 12 50 20" stroke="#6e4630" stroke-width="3" fill="none" stroke-linecap="round"/>
+            <rect x="22" y="6" width="14" height="14" rx="2" fill="#336140"/>
+            <rect x="28" y="6" width="2.5" height="14" fill="#f2c94c"/>
+            <rect x="38" y="2" width="12" height="16" rx="2" fill="#f2c94c"/>
+            <rect x="38" y="8.5" width="12" height="2.5" fill="#c8372d"/>
+            <!-- Papai Noel -->
+            <ellipse cx="86" cy="50" rx="20" ry="16" fill="#c8372d"/>
+            <rect x="66" y="52" width="40" height="6" fill="#2c2c2c"/>
+            <rect x="83" y="51" width="7" height="8" rx="1" fill="#f2c94c"/>
+            <circle cx="90" cy="26" r="11" fill="#f7d6c1"/>
+            <path d="M78 27 C78 44 84 50 90 50 C96 50 102 44 102 27 C98 33 94 35 90 35 C86 35 82 33 78 27 Z" fill="#fff" stroke="#e3e3e3" stroke-width="1"/>
+            <path d="M84 33 C86 30 89 30 90 32 C91 30 94 30 96 33 C93 35 87 35 84 33 Z" fill="#fff" stroke="#e3e3e3" stroke-width="1"/>
+            <circle cx="90" cy="30" r="2.6" fill="#e9897c"/>
+            <circle cx="86" cy="25" r="1.5" fill="#2c2c2c"/>
+            <circle cx="94" cy="25" r="1.5" fill="#2c2c2c"/>
+            <path d="M78 20 C80 6 98 2 106 12 C110 17 112 22 114 26 L102 20 Z" fill="#c8372d"/>
+            <circle cx="114" cy="27" r="4.5" fill="#fff" stroke="#e3e3e3" stroke-width="1"/>
+            <rect x="77" y="17" width="27" height="7" rx="3.5" fill="#fff" stroke="#e3e3e3" stroke-width="1"/>
+            <path d="M104 44 C112 42 118 46 124 50" stroke="#c8372d" stroke-width="7" stroke-linecap="round" fill="none"/>
+            <circle cx="125" cy="51" r="4" fill="#2c2c2c"/>
+            <!-- trenó -->
+            <path d="M10 58 H124 C134 58 138 50 136 42 L146 40 C150 60 138 78 118 78 H24 C14 78 10 68 10 58 Z" fill="#c8372d"/>
+            <path d="M14 64 H122" stroke="#f2c94c" stroke-width="3" stroke-linecap="round"/>
+            <path d="M34 78 V90 M106 78 V90" stroke="#7a5a2a" stroke-width="4" stroke-linecap="round"/>
+            <path d="M4 90 H126 C140 90 148 84 150 74" stroke="#7a5a2a" stroke-width="5" stroke-linecap="round" fill="none"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+  (function () {
+    var trilho = document.getElementById('natal-trilho');
+    if (!trilho) return;
+    var treno = document.getElementById('natal-treno');
+    var rastro = document.getElementById('natal-rastro');
+    var fases = trilho.querySelectorAll('.natal-fase');
+
+    fases.forEach(function (f) { f.style.left = f.getAttribute('data-pos') + '%'; });
+
+    function marcar(p) {
+      treno.style.left = p + '%';
+      rastro.style.width = Math.max(0, Math.min(p, 100)) + '%';
+      fases.forEach(function (f) {
+        f.classList.toggle('passou', p >= parseFloat(f.getAttribute('data-pos')));
+      });
+    }
+
+    // quem pediu menos animação no sistema vê o trenó parado na entrega
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      marcar(96);
+      return;
+    }
+
+    var VIAGEM = 9000;   // tempo para atravessar as 6 fases
+    var PAUSA = 1800;    // parada depois de entregar, antes de recomeçar
+    var inicio = null;
+
+    function quadro(agora) {
+      if (inicio === null) inicio = agora;
+      var t = (agora - inicio) % (VIAGEM + PAUSA);
+      var p = t < VIAGEM ? -8 + (t / VIAGEM) * 104 : 96;
+      marcar(p);
+      requestAnimationFrame(quadro);
+    }
+    requestAnimationFrame(quadro);
+  })();
+  </script>
+</section>
+<!-- ============ FIM NATAL 2026 ============ -->
+
 <!-- ============ CLIENTES E PARCEIROS ============ -->
 <section class="clientes" aria-label="Clientes e parceiros">
   <p class="clientes-titulo">Clientes e parceiros</p>
