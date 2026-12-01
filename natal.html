@@ -33,11 +33,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Até o Papai Noel tem processo | Natal PSFY</title>
-<meta name="description" content="O processo do Papai Noel, das cartas até a entrega das renas. E cada contrato fechado com a PSFY até 24 de dezembro vira 5 brinquedos doados para crianças em Curitiba.">
+<meta name="description" content="O processo do Papai Noel, das cartas até a entrega das renas. E cada contrato fechado com a PSFY até 24 de dezembro vira 3 brinquedos doados para crianças em Curitiba.">
 
 <meta property="og:type" content="website">
 <meta property="og:title" content="Até o Papai Noel tem processo">
-<meta property="og:description" content="Cada contrato fechado com a PSFY até 24 de dezembro vira 5 brinquedos doados para crianças em Curitiba.">
+<meta property="og:description" content="Cada contrato fechado com a PSFY até 24 de dezembro vira 3 brinquedos doados para crianças em Curitiba.">
 <meta property="og:url" content="https://www.psfy.com.br/natal.html">
 <meta property="og:image" content="https://www.psfy.com.br/natal-noel-feliz.jpg">
 <meta property="og:site_name" content="PSFY">
@@ -350,8 +350,8 @@
 <section class="secao">
   <div class="campanha">
     <div class="eyebrow">Campanha de Natal</div>
-    <h2 id="campanha-titulo">Cada contrato vira 5 brinquedos</h2>
-    <p class="regra" id="campanha-regra">Todo contrato fechado com a PSFY até <strong>24 de dezembro</strong> vira <strong>5 brinquedos doados</strong> para crianças em Curitiba. E como a gente pratica o que vende, as doações também andam num processo, e você acompanha cada uma aqui.</p>
+    <h2 id="campanha-titulo">Cada contrato vira 3 brinquedos</h2>
+    <p class="regra" id="campanha-regra">Todo contrato fechado com a PSFY até <strong>24 de dezembro</strong> vira <strong>3 brinquedos doados</strong> para crianças em Curitiba. E como a gente pratica o que vende, as doações também andam num processo, e você acompanha cada uma aqui.</p>
 
     <div class="contadores">
       <div class="contador"><div class="valor" id="n-contratos">0</div><div class="rotulo">contratos</div></div>
@@ -389,9 +389,11 @@
 // Exemplo de linha:  { fase: "comprado" },
 // =====================================================================
 var CONTRATOS = [
+  { fase: "assinado" },
+  { fase: "assinado" },
 ];
 
-var BRINQUEDOS_POR_CONTRATO = 5;
+var BRINQUEDOS_POR_CONTRATO = 3;
 var FIM_CAMPANHA = new Date('2026-12-25T00:00:00-03:00');
 
 // ===== QUADRO DA CAMPANHA =====
