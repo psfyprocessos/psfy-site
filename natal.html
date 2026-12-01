@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18487343134"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'AW-18487343134');
+</script>
+
+<!-- Conversoes PSFY -->
+<script>
+(function () {
+  var CONTATO = 'AW-18487343134/lLvXCIm7-4wdEJ7wue9E';
+
+  function registrar(destino) {
+    if (typeof gtag !== 'function') return;
+    gtag('event', 'conversion', { 'send_to': destino });
+  }
+
+  // Clique em qualquer link que abre o WhatsApp
+  document.addEventListener('click', function (evento) {
+    var alvo = evento.target;
+    if (!alvo || typeof alvo.closest !== 'function') return;
+    if (alvo.closest('a[href*="wa.me"]')) registrar(CONTATO);
+  }, true);
+})();
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Até o Papai Noel tem processo | Natal PSFY</title>
+<meta name="description" content="O processo do Papai Noel, das cartas até a entrega das renas. E cada contrato fechado com a PSFY até 24 de dezembro vira 5 brinquedos doados para crianças em Curitiba.">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Até o Papai Noel tem processo">
+<meta property="og:description" content="Cada contrato fechado com a PSFY até 24 de dezembro vira 5 brinquedos doados para crianças em Curitiba.">
+<meta property="og:url" content="https://www.psfy.com.br/natal.html">
+<meta property="og:image" content="https://www.psfy.com.br/natal-noel-feliz.jpg">
+<meta property="og:site_name" content="PSFY">
+
+<link rel="canonical" href="https://www.psfy.com.br/natal.html">
+<link rel="icon" type="image/png" href="favicon.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
+
+<!-- Tema claro ou escuro, igual ao resto do site. Roda antes de desenhar a página. -->
+<script>
+(function () {
+  var tema = null;
+  try { tema = localStorage.getItem('psfy-tema'); } catch (e) {}
+  document.documentElement.setAttribute('data-tema', tema === 'escuro' ? 'escuro' : 'claro');
+})();
+</script>
+
+<style>
+  :root {
+    color-scheme: light;
+    --verde: #336140;
+    --verde-esc: #274d33;
+    --verde-claro: #74B872;
+    --nevoa: #e4efe7;
+    --nevoa-2: #f4f7f3;
+    --vermelho: #b3392b;
+    --vermelho-claro: #fbeae7;
+    --fundo: #ffffff;
+    --superficie: #ffffff;
+    --titulo: #000000;
+    --texto: #2c2c2c;
+    --suave: #5f655d;
+    --borda: #e1e6df;
+    --verde-texto: #336140;
+    --fonte: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --max: 1040px;
+    --raio: 12px;
+    --raio-g: 20px;
+  }
+  :root[data-tema="escuro"] {
+    color-scheme: dark;
+    --verde: #3b7a4b;
+    --verde-esc: #2f6640;
+    --nevoa: #17241b;
+    --nevoa-2: #121914;
+    --vermelho: #ee8470;
+    --vermelho-claro: #2a1714;
+    --fundo: #0d1210;
+    --superficie: #172019;
+    --titulo: #f2f6f1;
+    --texto: #d3dad1;
+    --suave: #9da899;
+    --borda: #263129;
+    --verde-texto: #8dcc8a;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: var(--fonte); background: var(--fundo); color: var(--texto);
+    line-height: 1.5; -webkit-font-smoothing: antialiased;
+  }
+  a { text-decoration: none; color: inherit; }
+  img, svg { display: block; }
+
+  .topo {
+    padding: 18px 24px; display: flex; align-items: center; justify-content: space-between;
+    max-width: var(--max); margin: 0 auto; gap: 20px;
+  }
+  .topo .logo img { height: 56px; width: auto; }
+  :root[data-tema="escuro"] .topo .logo img { filter: invert(1); }
+  .voltar { font-size: 14px; color: var(--suave); }
+  .voltar:hover { color: var(--titulo); }
+
+  .secao { max-width: var(--max); margin: 0 auto; padding: 40px 24px; }
+
+  /* ============ ABERTURA ============ */
+  .abertura { padding-top: 24px; padding-bottom: 12px; }
+  .eyebrow {
+    font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase;
+    color: var(--vermelho); margin-bottom: 14px;
+  }
+  h1 {
+    font-size: clamp(32px, 5vw, 52px); font-weight: 700; line-height: 1.08;
+    letter-spacing: -0.03em; color: var(--titulo); margin-bottom: 18px;
+  }
+  h1 .italic { font-style: italic; font-weight: 400; color: var(--verde-texto); }
+  .abertura p { font-size: 18px; line-height: 1.65; max-width: 640px; color: var(--texto); }
+
+  /* ============ ANTES E DEPOIS ============ */
+  .antes-depois { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; padding-top: 8px; }
+  .quadro-ilustra { margin: 0; }
+  .quadro-ilustra img {
+    width: 100%; height: auto; aspect-ratio: 1400 / 765; object-fit: cover;
+    border-radius: var(--raio-g); background: var(--nevoa);
+  }
+  .quadro-ilustra figcaption { margin-top: 14px; display: flex; gap: 12px; align-items: flex-start; }
+  .selo {
+    flex-shrink: 0; font-size: 12px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase;
+    padding: 5px 11px; border-radius: 999px; margin-top: 1px;
+  }
+  .quadro-ilustra.sem .selo { background: var(--vermelho-claro); color: var(--vermelho); }
+  .quadro-ilustra.com .selo { background: var(--nevoa); color: var(--verde-texto); }
+  .quadro-ilustra figcaption span:last-child { font-size: 15px; line-height: 1.5; color: var(--texto); }
+
+  /* ============ PROCESSO ANIMADO ============ */
+  h2 {
+    font-size: clamp(24px, 3.2vw, 32px); font-weight: 700; letter-spacing: -0.02em;
+    line-height: 1.2; color: var(--titulo); margin-bottom: 10px;
+  }
+  .sub { font-size: 16px; color: var(--suave); margin-bottom: 28px; max-width: 620px; }
+
+  .fluxo {
+    display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px;
+    counter-reset: fase;
+  }
+  .fase {
+    position: relative; background: var(--nevoa-2); border: 1.5px solid var(--borda);
+    border-radius: var(--raio); padding: 16px 14px 14px; min-height: 230px;
+    display: flex; flex-direction: column; gap: 10px;
+    transition: border-color 0.35s, background 0.35s, transform 0.35s;
+  }
+  .fase-num {
+    width: 26px; height: 26px; border-radius: 50%; background: var(--borda); color: var(--suave);
+    font-size: 13px; font-weight: 700; display: flex; align-items: center; justify-content: center;
+    transition: background 0.35s, color 0.35s;
+  }
+  .fase h3 { font-size: 15px; font-weight: 700; line-height: 1.25; color: var(--titulo); }
+  .fase .polo { font-size: 13px; line-height: 1.45; color: var(--texto); }
+  .fase .empresa {
+    margin-top: auto; font-size: 12px; line-height: 1.4; color: var(--verde-texto);
+    font-weight: 500; padding-top: 10px; border-top: 1px dashed var(--borda);
+  }
+  .fase.ativa { border-color: var(--vermelho); background: var(--vermelho-claro); transform: translateY(-4px); }
+  .fase.ativa .fase-num { background: var(--vermelho); color: #fff; }
+  .fase.feita .fase-num { background: var(--verde); color: #fff; }
+
+  /* a cartinha que anda de fase em fase */
+  .carta {
+    display: inline-flex; align-items: center; gap: 6px; align-self: flex-start;
+    background: var(--superficie); border: 1px solid var(--borda); border-radius: 8px;
+    padding: 5px 9px; font-size: 12px; font-weight: 600; color: var(--titulo);
+    box-shadow: 0 6px 14px rgba(0,0,0,0.10);
+    animation: chegar 0.45s ease-out;
+  }
+  .carta svg { width: 15px; height: 15px; color: var(--vermelho); }
+  @keyframes chegar {
+    from { opacity: 0; transform: translateX(-14px) scale(0.92); }
+    to { opacity: 1; transform: none; }
+  }
+  .legenda { margin-top: 16px; font-size: 13px; color: var(--suave); }
+  .legenda span { color: var(--verde-texto); font-weight: 600; }
+
+  /* ============ CAMPANHA ============ */
+  .campanha {
+    background: var(--nevoa); border-radius: var(--raio-g); padding: 40px 32px;
+  }
+  .campanha .eyebrow { color: var(--verde-texto); }
+  .regra { font-size: 17px; line-height: 1.65; max-width: 640px; margin-bottom: 28px; }
+  .regra strong { color: var(--titulo); }
+
+  .contadores { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 28px; }
+  .contador {
+    background: var(--superficie); border-radius: var(--raio); padding: 20px 14px; text-align: center;
+  }
+  .contador .valor {
+    font-size: clamp(28px, 4vw, 40px); font-weight: 700; letter-spacing: -0.03em;
+    color: var(--verde-texto); line-height: 1; margin-bottom: 8px;
+  }
+  .contador .rotulo { font-size: 13px; color: var(--suave); font-weight: 500; }
+
+  .quadro { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  .coluna {
+    background: var(--superficie); border-radius: var(--raio); padding: 16px; min-height: 140px;
+  }
+  .coluna h4 {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase;
+    color: var(--suave); margin-bottom: 12px; display: flex; justify-content: space-between;
+  }
+  .lote {
+    border: 1.5px solid var(--borda); border-radius: 10px; padding: 10px 12px; margin-bottom: 8px;
+    font-size: 14px; font-weight: 600; color: var(--titulo);
+    display: flex; justify-content: space-between; align-items: center; gap: 8px;
+  }
+  .lote small { font-weight: 500; color: var(--suave); font-size: 12px; white-space: nowrap; }
+  .coluna.entregue .lote { border-color: var(--verde-claro); }
+  .vazio { font-size: 13px; color: var(--suave); line-height: 1.5; }
+
+  .nota { margin-top: 18px; font-size: 13px; color: var(--suave); line-height: 1.55; }
+
+  /* ============ CTA ============ */
+  .cta { text-align: center; padding-top: 20px; padding-bottom: 60px; }
+  .cta p { font-size: 16px; color: var(--suave); max-width: 480px; margin: 0 auto 24px; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 10px; padding: 14px 24px;
+    border-radius: 999px; font-weight: 500; font-size: 15px;
+    background: var(--verde); color: #fff; transition: transform 0.2s, background 0.2s;
+  }
+  .btn:hover { background: var(--verde-esc); transform: translateY(-2px); }
+  .btn svg { width: 20px; height: 20px; }
+
+  .rodape { padding: 28px 24px 90px; text-align: center; font-size: 13px; color: var(--suave); }
+
+  /* ============ CELULAR ============ */
+  @media (max-width: 900px) {
+    .fluxo { grid-template-columns: repeat(3, 1fr); }
+  }
+  @media (max-width: 640px) {
+    .topo .logo img { height: 44px; }
+    .antes-depois { grid-template-columns: 1fr; gap: 28px; }
+    .abertura p { font-size: 16px; }
+    .fluxo { grid-template-columns: 1fr; gap: 8px; }
+    .fase { min-height: 0; display: grid; grid-template-columns: 26px 1fr; column-gap: 12px; row-gap: 4px; padding: 14px; }
+    .fase > * { grid-column: 2; }
+    .fase > .fase-num { grid-column: 1; grid-row: 1 / span 5; }
+    .fase .empresa { margin-top: 4px; }
+    .fase.ativa { transform: none; }
+    .campanha { padding: 28px 18px; }
+    .contadores { grid-template-columns: 1fr 1fr 1fr; gap: 8px; }
+    .contador { padding: 14px 6px; }
+    .contador .rotulo { font-size: 11.5px; }
+    .quadro { grid-template-columns: 1fr; }
+    .coluna { min-height: 0; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .carta { animation: none; }
+    .fase { transition: none; }
+  }
+</style>
+</head>
+<body>
+
+<header class="topo">
+  <a href="index.html" class="logo"><img src="logo-site.png" alt="PSFY"></a>
+  <a href="index.html" class="voltar">← Voltar para o site</a>
+</header>
+
+<!-- ============ ABERTURA ============ -->
+<section class="secao abertura">
+  <div>
+    <div class="eyebrow">Boas festas da PSFY</div>
+    <h1>Até o Papai Noel <span class="italic">tem processo</span></h1>
+    <p>São milhões de cartas, um único trenó e uma noite só para entregar tudo. Sem processo, não tem Natal. A gente desenhou como seria a operação do Polo Norte, e cada etapa é algo que fazemos nas empresas o ano inteiro.</p>
+  </div>
+
+</section>
+
+<!-- ============ ANTES E DEPOIS ============ -->
+<section class="secao antes-depois">
+  <figure class="quadro-ilustra sem">
+    <img src="natal-noel-cansado.jpg" alt="Papai Noel cansado tentando enfiar um saco cheio de cartas numa chaminé" width="1400" height="765" decoding="async">
+    <figcaption><span class="selo">Sem processo</span><span>Carta empilhada, tudo na mão e o Papai Noel no limite antes da noite começar.</span></figcaption>
+  </figure>
+  <figure class="quadro-ilustra com">
+    <img src="natal-noel-feliz.jpg" alt="Papai Noel sorrindo, carregando o saco de cartas organizado a caminho do correio do Polo Norte" width="1400" height="765" decoding="async">
+    <figcaption><span class="selo">Com processo</span><span>Cada carta no seu lugar, cada etapa com dono e a entrega no prazo.</span></figcaption>
+  </figure>
+</section>
+
+<!-- ============ PROCESSO ANIMADO ============ -->
+<section class="secao">
+  <h2>O processo do Polo Norte</h2>
+  <p class="sub">Acompanhe a cartinha andando pelas fases. Embaixo de cada uma está o que isso significa numa empresa de verdade.</p>
+
+  <div class="fluxo" id="fluxo">
+    <div class="fase">
+      <div class="fase-num">1</div>
+      <h3>Cartas recebidas</h3>
+      <p class="polo">Toda carta entra pelo mesmo formulário, com nome, endereço e pedido.</p>
+      <p class="empresa">Na empresa, uma porta de entrada única e nada perdido no e-mail.</p>
+    </div>
+    <div class="fase">
+      <div class="fase-num">2</div>
+      <h3>Triagem</h3>
+      <p class="polo">A lista de bonzinhos é separada por regra, sem achismo.</p>
+      <p class="empresa">Na empresa, regra simples resolve antes de pensar em IA.</p>
+    </div>
+    <div class="fase">
+      <div class="fase-num">3</div>
+      <h3>Aprovação da Mamãe Noel</h3>
+      <p class="polo">Presente acima do orçamento só segue com o ok dela.</p>
+      <p class="empresa">Na empresa, alçada de aprovação por valor com histórico.</p>
+    </div>
+    <div class="fase">
+      <div class="fase-num">4</div>
+      <h3>Oficina dos duendes</h3>
+      <p class="polo">Cada presente tem prazo, e o atraso avisa sozinho.</p>
+      <p class="empresa">Na empresa, prazo por etapa com alerta automático.</p>
+    </div>
+    <div class="fase">
+      <div class="fase-num">5</div>
+      <h3>Logística das renas</h3>
+      <p class="polo">Presente pronto já abre a entrega, sem ninguém repassar recado.</p>
+      <p class="empresa">Na empresa, processos conectados que conversam entre si.</p>
+    </div>
+    <div class="fase">
+      <div class="fase-num">6</div>
+      <h3>Entregue</h3>
+      <p class="polo">O painel mostra quantos presentes chegaram na noite de Natal.</p>
+      <p class="empresa">Na empresa, painel com dado confiável para decidir.</p>
+    </div>
+  </div>
+  <p class="legenda">Em vermelho, a fase em que a carta está agora. Em <span>verde</span>, as fases já concluídas.</p>
+</section>
+
+<!-- ============ CAMPANHA ============ -->
+<section class="secao">
+  <div class="campanha">
+    <div class="eyebrow">Campanha de Natal</div>
+    <h2 id="campanha-titulo">Cada contrato vira 5 brinquedos</h2>
+    <p class="regra" id="campanha-regra">Todo contrato fechado com a PSFY até <strong>24 de dezembro</strong> vira <strong>5 brinquedos doados</strong> para crianças em Curitiba. E como a gente pratica o que vende, as doações também andam num processo, e você acompanha cada uma aqui.</p>
+
+    <div class="contadores">
+      <div class="contador"><div class="valor" id="n-contratos">0</div><div class="rotulo">contratos</div></div>
+      <div class="contador"><div class="valor" id="n-brinquedos">0</div><div class="rotulo">brinquedos</div></div>
+      <div class="contador"><div class="valor" id="n-entregues">0</div><div class="rotulo">já entregues</div></div>
+    </div>
+
+    <div class="quadro">
+      <div class="coluna" data-fase="assinado"><h4>Contrato fechado <span></span></h4></div>
+      <div class="coluna" data-fase="comprado"><h4>Brinquedos comprados <span></span></h4></div>
+      <div class="coluna entregue" data-fase="entregue"><h4>Entregue na doação <span></span></h4></div>
+    </div>
+
+    <p class="nota">Os contratos aparecem sem o nome do cliente. A doação é feita pela PSFY e não muda em nada o valor do contrato.</p>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section class="secao cta">
+  <h2>Seu processo chega organizado em 2027?</h2>
+  <p>Se o Polo Norte consegue, sua empresa também consegue. Conta para a gente onde o trabalho está travando.</p>
+  <a class="btn" href="https://wa.me/5541995041300?text=Ol%C3%A1!%20Vim%20pela%20p%C3%A1gina%20de%20Natal%20da%20PSFY." target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    Falar com o Henrique no WhatsApp
+  </a>
+</section>
+
+<footer class="rodape">PSFY · Processos Simples · Boas festas</footer>
+
+<script>
+// =====================================================================
+// CONTRATOS DA CAMPANHA
+// É só aqui que você mexe quando fechar contrato ou entregar brinquedo.
+// Cada linha é um contrato. A fase pode ser "assinado", "comprado" ou "entregue".
+// Exemplo de linha:  { fase: "comprado" },
+// =====================================================================
+var CONTRATOS = [
+];
+
+var BRINQUEDOS_POR_CONTRATO = 5;
+var FIM_CAMPANHA = new Date('2026-12-25T00:00:00-03:00');
+
+// ===== QUADRO DA CAMPANHA =====
+(function () {
+  var total = CONTRATOS.length;
+  var entregues = CONTRATOS.filter(function (c) { return c.fase === 'entregue'; }).length;
+
+  document.getElementById('n-contratos').textContent = total;
+  document.getElementById('n-brinquedos').textContent = total * BRINQUEDOS_POR_CONTRATO;
+  document.getElementById('n-entregues').textContent = entregues * BRINQUEDOS_POR_CONTRATO;
+
+  var colunas = document.querySelectorAll('.quadro .coluna');
+  colunas.forEach(function (coluna) {
+    var fase = coluna.getAttribute('data-fase');
+    var qtd = 0;
+    CONTRATOS.forEach(function (c, i) {
+      if (c.fase !== fase) return;
+      qtd++;
+      var lote = document.createElement('div');
+      lote.className = 'lote';
+      lote.innerHTML = 'Contrato ' + (i + 1) + ' <small>' + BRINQUEDOS_POR_CONTRATO + ' brinquedos</small>';
+      coluna.appendChild(lote);
+    });
+    coluna.querySelector('h4 span').textContent = qtd;
+    if (qtd === 0) {
+      var vazio = document.createElement('p');
+      vazio.className = 'vazio';
+      vazio.textContent = fase === 'assinado' && total === 0
+        ? 'O primeiro lote de brinquedos sai com o primeiro contrato.'
+        : 'Nenhum lote nesta fase.';
+      coluna.appendChild(vazio);
+    }
+  });
+
+  // Depois do dia 24 a página vira agradecimento, sem ninguém precisar lembrar de trocar
+  if (new Date() >= FIM_CAMPANHA) {
+    document.getElementById('campanha-titulo').textContent = 'Campanha encerrada, obrigado!';
+    document.getElementById('campanha-regra').innerHTML =
+      'Foram <strong>' + (total * BRINQUEDOS_POR_CONTRATO) + ' brinquedos</strong> doados para crianças em Curitiba neste Natal. Obrigado a todos os clientes que fecharam com a PSFY em dezembro.';
+  }
+})();
+
+// ===== CARTINHA ANDANDO PELO PROCESSO =====
+(function () {
+  var fases = document.querySelectorAll('#fluxo .fase');
+  if (!fases.length) return;
+
+  var carta = document.createElement('div');
+  carta.className = 'carta';
+  carta.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Carta nº 2026';
+
+  var atual = 0;
+  function mostrar() {
+    fases.forEach(function (fase, i) {
+      fase.classList.toggle('ativa', i === atual);
+      fase.classList.toggle('feita', i < atual);
+    });
+    // recria o elemento para a animação de chegada rodar de novo
+    var nova = carta.cloneNode(true);
+    var antiga = document.querySelector('#fluxo .carta');
+    if (antiga) antiga.remove();
+    fases[atual].insertBefore(nova, fases[atual].querySelector('.polo'));
+  }
+
+  mostrar();
+  setInterval(function () {
+    atual = (atual + 1) % (fases.length + 1);
+    // uma pausa curta depois de entregue, antes de começar a próxima carta
+    if (atual === fases.length) {
+      fases.forEach(function (f) { f.classList.remove('ativa'); f.classList.add('feita'); });
+      var c = document.querySelector('#fluxo .carta');
+      if (c) c.remove();
+      return;
+    }
+    mostrar();
+  }, 2200);
+})();
+</script>
+
+</body>
+</html>
