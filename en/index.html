@@ -806,6 +806,31 @@
 </head>
 <body>
 
+<!-- ============ AVISO DE FIM DE ANO 2026 (bloco inteiro, pode apagar em janeiro) ============ -->
+<!-- O aviso some sozinho a partir de 1º de janeiro de 2027. -->
+<aside class="festas-aviso" id="festas-aviso" aria-label="Year-end notice">
+  <style>
+    .festas-aviso { background: #15281c; color: #dbe5dc; font-family: inherit; font-size: 13.5px; line-height: 1.45; }
+    .festas-aviso p { max-width: 1160px; margin: 0 auto; padding: 9px 24px; text-align: center; text-wrap: balance; color: inherit; font-size: inherit; }
+    .festas-aviso strong { color: #ffffff; font-weight: 600; }
+    .festas-aviso strong::before {
+      content: ''; display: inline-block; width: 7px; height: 7px; border-radius: 50%;
+      background: #74B872; margin-right: 8px; vertical-align: 1px;
+    }
+    :root[data-tema="escuro"] .festas-aviso { border-bottom: 1px solid #263129; }
+    @media (max-width: 600px) {
+      .festas-aviso { font-size: 13px; }
+      .festas-aviso p { padding: 9px 16px; }
+    }
+  </style>
+  <p><strong>Happy holidays.</strong> PSFY remains open through the holiday season, pausing only on December&nbsp;24,&nbsp;25,&nbsp;30&nbsp;and&nbsp;31.</p>
+  <script>
+    // Depois do dia 31 o aviso some sozinho, sem ninguém precisar lembrar de tirar
+    if (new Date() >= new Date('2027-01-01T00:00:00-03:00')) document.getElementById('festas-aviso').remove();
+  </script>
+</aside>
+<!-- ============ FIM DO AVISO DE FIM DE ANO ============ -->
+
 <header class="topo">
   <div class="topo-inner">
     <a href="#" class="topo-logo"><img src="../logo-site.png" alt="PSFY, home" width="154" height="96"></a>
