@@ -435,6 +435,16 @@
   @media (max-width: 360px) {
     .canal svg { display: none; }
   }
+  /* Abaixo de 350 de largura os nomes das etapas empurravam a página inteira pro lado */
+  @media (max-width: 350px) {
+    .hero-grid { grid-template-columns: minmax(0, 1fr); }
+    .pipe { padding: 14px 10px 12px; }
+    .pipe-entrada { gap: 4px; }
+    .canal { font-size: 11px; padding: 7px 4px; }
+    .fase { padding: 10px 2px 12px; }
+    .fase-nome { font-size: 9px; gap: 3px; }
+    .fase-nome::before { display: none; }
+  }
 
   /* ============ CLIENTES (CARROSSEL) ============ */
   .clientes { padding: 44px 0 48px; border-top: 1px solid var(--borda); border-bottom: 1px solid var(--borda); overflow: hidden; }
