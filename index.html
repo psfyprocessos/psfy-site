@@ -807,7 +807,7 @@
 <body>
 
 <!-- ============ AVISO DE FIM DE ANO 2026 (bloco inteiro, pode apagar em janeiro) ============ -->
-<!-- O aviso some sozinho a partir de 1º de janeiro de 2027. -->
+<!-- O aviso some sozinho a partir de 2 de janeiro de 2027. -->
 <aside class="festas-aviso" id="festas-aviso" aria-label="Aviso de fim de ano">
   <style>
     .festas-aviso { background: #15281c; color: #dbe5dc; font-family: inherit; font-size: 13.5px; line-height: 1.45; }
@@ -823,10 +823,10 @@
       .festas-aviso p { padding: 9px 16px; }
     }
   </style>
-  <p><strong>Boas festas.</strong> A PSFY segue em operação neste fim de ano, com pausa no atendimento apenas nos dias 24,&nbsp;25,&nbsp;30&nbsp;e&nbsp;31 de&nbsp;dezembro.</p>
+  <p><strong>Boas festas.</strong> A PSFY segue em operação neste fim de ano, com pausa no atendimento apenas nos dias 24,&nbsp;25,&nbsp;30&nbsp;e&nbsp;31 de&nbsp;dezembro e&nbsp;1º&nbsp;de&nbsp;janeiro.</p>
   <script>
-    // Depois do dia 31 o aviso some sozinho, sem ninguém precisar lembrar de tirar
-    if (new Date() >= new Date('2027-01-01T00:00:00-03:00')) document.getElementById('festas-aviso').remove();
+    // Depois do dia 1º de janeiro o aviso some sozinho, sem ninguém precisar lembrar de tirar
+    if (new Date() >= new Date('2027-01-02T00:00:00-03:00')) document.getElementById('festas-aviso').remove();
   </script>
 </aside>
 <!-- ============ FIM DO AVISO DE FIM DE ANO ============ -->
