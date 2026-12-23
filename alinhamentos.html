@@ -390,7 +390,7 @@ window.psfyEnviaMake = function (dados) {
     fetch('https://hook.us2.make.com/ugyvtpodyhrgkpiy0m2db3liut4yfrjm', {
       method: 'POST',
       headers: { 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8' },
-      body: new URLSearchParams(corpo).toString(),
+      body: new URLSearchParams(window.psfyComOrigem ? window.psfyComOrigem(corpo) : corpo).toString(),
       keepalive: true
     }).catch(function () {});
   } catch (e) {}
@@ -409,6 +409,11 @@ window.psfyMascaraFone = function (campo) {
   });
 };
 </script>
+<!-- Medição de visitas da Vercel, sem cookie. Só conta depois de ativar o Web Analytics no painel da Vercel. -->
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+<script defer src="/_vercel/insights/script.js"></script>
+<!-- Origem do visitante, usada nos formulários e nos botões de WhatsApp. Ver o arquivo origem.js. -->
+<script defer src="/origem.js"></script>
 </head>
 <body>
 
@@ -700,6 +705,9 @@ window.psfyMascaraFone = function (campo) {
       msg += linha('Temas', temas);
       msg += linha('Contexto', valor('contexto'));
     }
+
+    // Diz por onde a pessoa encontrou a PSFY, quando dá pra saber (ver origem.js)
+    if (window.psfyFraseOrigem && window.psfyFraseOrigem()) msg += '\n' + window.psfyFraseOrigem() + '\n';
 
     psfyEnviaMake({
       origem: 'alinhamentos', idioma: 'pt',

@@ -2041,6 +2041,11 @@
     .treino-visual { padding: 32px 24px; }
   }
 </style>
+<!-- Medição de visitas da Vercel, sem cookie. Só conta depois de ativar o Web Analytics no painel da Vercel. -->
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+<script defer src="/_vercel/insights/script.js"></script>
+<!-- Origem do visitante, usada nos formulários e nos botões de WhatsApp. Ver o arquivo origem.js. -->
+<script defer src="/origem.js"></script>
 </head>
 <body>
 
@@ -3103,12 +3108,12 @@
     fetch(WEBHOOK, {
       method: 'POST',
       headers: { 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8' },
-      body: new URLSearchParams({
+      body: new URLSearchParams((window.psfyComOrigem || function (d) { return d; })({
         origem: 'apresentacao', idioma: 'en', pagina: location.href,
         nome: nome, empresa: '', email: valor(document.getElementById('psfy-modal-email')),
         telefone: fone, mensagem: '', gclid: gclid,
         enviado_em: new Date().toISOString(), armadilha: ''
-      }).toString(),
+      })).toString(),
       keepalive: true
     }).then(sucesso).catch(sucesso);
   });

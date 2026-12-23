@@ -284,6 +284,11 @@
     .footer { padding-bottom: 88px; }
   }
 </style>
+<!-- Medição de visitas da Vercel, sem cookie. Só conta depois de ativar o Web Analytics no painel da Vercel. -->
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+<script defer src="/_vercel/insights/script.js"></script>
+<!-- Origem do visitante, usada nos formulários e nos botões de WhatsApp. Ver o arquivo origem.js. -->
+<script defer src="/origem.js"></script>
 </head>
 <body>
 
@@ -709,7 +714,7 @@
     fetch(WEBHOOK, {
       method: 'POST',
       headers: { 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8' },
-      body: new URLSearchParams(dados).toString(),
+      body: new URLSearchParams(window.psfyComOrigem ? window.psfyComOrigem(dados) : dados).toString(),
       keepalive: true
     })
     .then(sucesso)
