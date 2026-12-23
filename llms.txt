@@ -1,0 +1,39 @@
+# PSFY
+
+> A PSFY é uma consultoria independente de processos e automação, com sede em Curitiba, Brasil. Ela entende como o processo da empresa funciona hoje, junta tudo num fluxo só e automatiza o trabalho repetitivo. A principal ferramenta é o Pipefy, com Make, Zapier, Typebot e IA quando o processo pede.
+
+Fatos principais
+- Fundador: Henrique Sofiati, que trabalhou dentro do Pipefy, na melhoria contínua do back office e depois no time de Parceiros
+- A PSFY é independente. Não revende licença do Pipefy e não tem vínculo oficial com nenhuma ferramenta
+- O trabalho é todo remoto, com operações atendidas em vários estados do Brasil e cliente nos Estados Unidos
+- A primeira contratação é o Pacote de Horas, com 10 horas e treinamento incluso. Também existem consultoria mensal e projeto fechado
+- O valor é combinado depois de entender o processo, e o cliente recebe a previsão de horas antes de cada etapa
+- Contato: WhatsApp +55 41 99504-1300 e contato@psfy.com.br
+
+## Páginas principais
+
+- [Página inicial](https://www.psfy.com.br/): o que a PSFY faz, casos reais e como começar
+- [Consultoria Pipefy](https://www.psfy.com.br/consultoria-pipefy.html): implementação do zero, ajuste de pipes que já existem, automações, processos conectados, integrações e treinamento do time
+- [Pedir orçamento](https://www.psfy.com.br/orcamento.html)
+- [Agendar uma conversa de 30 minutos](https://www.psfy.com.br/alinhamentos.html)
+- [Segurança e compliance](https://www.psfy.com.br/seguranca.html): protocolo de segurança de dados, LGPD e formas de pagamento
+- [Blog](https://www.psfy.com.br/blog.html)
+
+## Casos
+
+- Wrental, locação de plataformas aéreas: compras de 9 sedes num processo só, com 6.016 pedidos concluídos em 18 meses e prazo mediano de 12 dias. [Caso completo](https://www.psfy.com.br/artigos/processo-de-compras-wrental.html)
+- Labhoro, corretora de grãos: mapeamento e diagnóstico da operação, com 9 entrevistas, que mostrou que o erro de faturamento nascia quando os dados eram digitados de novo
+- Diageo: evolução de processos em Pipefy ligados à frota e reserva de salas sem email
+- Ornare: Pipefy integrado com Zapier, com custo anual de ferramentas 66% menor na primeira entrega
+
+## Artigos
+
+- [Automação nativa, integrador ou IA? Como escolher o que usar em cada etapa do processo](https://www.psfy.com.br/artigos/automacao-nativa-integrador-ou-ia.html)
+- [Como limpar uma base de leads bagunçada usando IA](https://www.psfy.com.br/artigos/como-limpar-base-de-leads-com-ia.html)
+- [Como organizar as demandas do marketing em um fluxo só](https://www.psfy.com.br/artigos/como-organizar-demandas-de-marketing.html)
+- [O Google dizia 2 leads e o WhatsApp dizia 0](https://www.psfy.com.br/artigos/formulario-do-site-perdendo-leads.html)
+- [6.016 pedidos em 18 meses, o processo de compras da Wrental](https://www.psfy.com.br/artigos/processo-de-compras-wrental.html)
+
+## English
+
+- [English version of the site](https://www.psfy.com.br/en/)

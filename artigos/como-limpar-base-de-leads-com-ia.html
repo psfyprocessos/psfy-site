@@ -54,6 +54,33 @@
 <meta property="og:site_name" content="PSFY">
 
 <link rel="canonical" href="https://www.psfy.com.br/artigos/como-limpar-base-de-leads-com-ia.html">
+<!-- Dados do artigo para buscadores e assistentes de IA -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Como limpar uma base de leads bagunçada usando IA",
+  "description": "Como uma concessionária passou a receber contatos já padronizados, sem duplicados e validados por IA, sem aumentar trabalho manual.",
+  "datePublished": "2026-09-18",
+  "inLanguage": "pt-BR",
+  "mainEntityOfPage": "https://www.psfy.com.br/artigos/como-limpar-base-de-leads-com-ia.html",
+  "url": "https://www.psfy.com.br/artigos/como-limpar-base-de-leads-com-ia.html",
+  "image": "https://www.psfy.com.br/og-psfy.png",
+  "author": {
+    "@type": "Person",
+    "name": "Henrique Sofiati"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "PSFY",
+    "url": "https://www.psfy.com.br/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.psfy.com.br/logo.png"
+    }
+  }
+}
+</script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -222,6 +249,11 @@
     .footer { padding-bottom: 88px; }
   }
 </style>
+<!-- Medição de visitas da Vercel, sem cookie. Só conta depois de ativar o Web Analytics no painel da Vercel. -->
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+<script defer src="/_vercel/insights/script.js"></script>
+<!-- Origem do visitante, usada nos formulários e nos botões de WhatsApp. Ver o arquivo origem.js. -->
+<script defer src="/origem.js"></script>
 </head>
 <body>
 
@@ -533,7 +565,7 @@
     fetch(WEBHOOK, {
       method: 'POST',
       headers: { 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8' },
-      body: new URLSearchParams(dados).toString(),
+      body: new URLSearchParams(window.psfyComOrigem ? window.psfyComOrigem(dados) : dados).toString(),
       keepalive: true
     })
     .then(sucesso)

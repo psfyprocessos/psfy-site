@@ -45,6 +45,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>PSFY | Book a call</title>
 <meta name="description" content="Book a 30-minute call with PSFY. Three quick steps and we confirm the time on WhatsApp.">
+<link rel="canonical" href="https://www.psfy.com.br/en/alinhamentos.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="PSFY | Book a call">
+<meta property="og:description" content="Book a 30-minute call with PSFY. Three quick steps and we confirm the time on WhatsApp.">
+<meta property="og:url" content="https://www.psfy.com.br/en/alinhamentos.html">
+<meta property="og:image" content="https://www.psfy.com.br/og-psfy-en.png">
+<meta property="og:site_name" content="PSFY">
+<meta property="og:locale" content="en_US">
 <link rel="icon" type="image/png" href="../favicon.png">
 <link rel="alternate" hreflang="pt-BR" href="https://www.psfy.com.br/alinhamentos.html">
 <link rel="alternate" hreflang="en" href="https://www.psfy.com.br/en/alinhamentos.html">
@@ -243,7 +251,7 @@ window.psfyEnviaMake = function (dados) {
     fetch('https://hook.us2.make.com/ugyvtpodyhrgkpiy0m2db3liut4yfrjm', {
       method: 'POST',
       headers: { 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8' },
-      body: new URLSearchParams(corpo).toString(),
+      body: new URLSearchParams(window.psfyComOrigem ? window.psfyComOrigem(corpo) : corpo).toString(),
       keepalive: true
     }).catch(function () {});
   } catch (e) {}
@@ -262,6 +270,11 @@ window.psfyMascaraFone = function (campo) {
   });
 };
 </script>
+<!-- Medição de visitas da Vercel, sem cookie. Só conta depois de ativar o Web Analytics no painel da Vercel. -->
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+<script defer src="/_vercel/insights/script.js"></script>
+<!-- Origem do visitante, usada nos formulários e nos botões de WhatsApp. Ver o arquivo origem.js. -->
+<script defer src="/origem.js"></script>
 </head>
 <body>
 
@@ -516,6 +529,9 @@ window.psfyMascaraFone = function (campo) {
       msg += linha('Topics', temas);
       msg += linha('Context', valor('contexto'));
     }
+
+    // Diz por onde a pessoa encontrou a PSFY, quando dá pra saber (ver origem.js)
+    if (window.psfyFraseOrigem && window.psfyFraseOrigem()) msg += '\n' + window.psfyFraseOrigem() + '\n';
 
     psfyEnviaMake({
       origem: 'alinhamentos', idioma: 'en',

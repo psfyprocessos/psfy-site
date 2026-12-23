@@ -45,6 +45,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>PSFY | Security &amp; compliance</title>
 <meta name="description" content="PSFY data security protocol, LGPD-compliant tools and payment methods.">
+<link rel="canonical" href="https://www.psfy.com.br/en/seguranca.html">
 <link rel="icon" type="image/png" href="../favicon.png">
 <link rel="alternate" hreflang="pt-BR" href="https://www.psfy.com.br/seguranca.html">
 <link rel="alternate" hreflang="en" href="https://www.psfy.com.br/en/seguranca.html">
@@ -54,7 +55,7 @@
 <meta property="og:title" content="PSFY | Security &amp; compliance">
 <meta property="og:description" content="PSFY data security protocol, LGPD-compliant tools and payment methods.">
 <meta property="og:url" content="https://www.psfy.com.br/en/seguranca.html">
-<meta property="og:image" content="https://www.psfy.com.br/logo.png">
+<meta property="og:image" content="https://www.psfy.com.br/og-psfy-en.png">
 <meta property="og:site_name" content="PSFY">
 <meta property="og:locale" content="en_US">
 
@@ -234,6 +235,11 @@
     .cta-botoes .btn { width: 100%; }
   }
 </style>
+<!-- Medição de visitas da Vercel, sem cookie. Só conta depois de ativar o Web Analytics no painel da Vercel. -->
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+<script defer src="/_vercel/insights/script.js"></script>
+<!-- Origem do visitante, usada nos formulários e nos botões de WhatsApp. Ver o arquivo origem.js. -->
+<script defer src="/origem.js"></script>
 </head>
 <body>
 
@@ -531,7 +537,7 @@
     fetch(WEBHOOK, {
       method: 'POST',
       headers: { 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8' },
-      body: new URLSearchParams(dados).toString(),
+      body: new URLSearchParams(window.psfyComOrigem ? window.psfyComOrigem(dados) : dados).toString(),
       keepalive: true
     })
     .then(sucesso)

@@ -57,6 +57,33 @@
 <meta property="og:site_name" content="PSFY">
 
 <link rel="canonical" href="https://www.psfy.com.br/artigos/automacao-nativa-integrador-ou-ia.html">
+<!-- Dados do artigo para buscadores e assistentes de IA -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Automação nativa, integrador ou IA? Como escolher o que usar em cada etapa do processo",
+  "description": "Como decidir, etapa por etapa, quando usar a automação nativa do Pipefy, um integrador como a Make ou IA. Três perguntas e um exemplo de contas a pagar.",
+  "datePublished": "2026-10-27",
+  "inLanguage": "pt-BR",
+  "mainEntityOfPage": "https://www.psfy.com.br/artigos/automacao-nativa-integrador-ou-ia.html",
+  "url": "https://www.psfy.com.br/artigos/automacao-nativa-integrador-ou-ia.html",
+  "image": "https://www.psfy.com.br/og-psfy.png",
+  "author": {
+    "@type": "Person",
+    "name": "Henrique Sofiati"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "PSFY",
+    "url": "https://www.psfy.com.br/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.psfy.com.br/logo.png"
+    }
+  }
+}
+</script>
 <link rel="icon" type="image/png" href="../favicon.png">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -284,6 +311,11 @@
     .footer { padding-bottom: 88px; }
   }
 </style>
+<!-- Medição de visitas da Vercel, sem cookie. Só conta depois de ativar o Web Analytics no painel da Vercel. -->
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+<script defer src="/_vercel/insights/script.js"></script>
+<!-- Origem do visitante, usada nos formulários e nos botões de WhatsApp. Ver o arquivo origem.js. -->
+<script defer src="/origem.js"></script>
 </head>
 <body>
 
@@ -709,7 +741,7 @@
     fetch(WEBHOOK, {
       method: 'POST',
       headers: { 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8' },
-      body: new URLSearchParams(dados).toString(),
+      body: new URLSearchParams(window.psfyComOrigem ? window.psfyComOrigem(dados) : dados).toString(),
       keepalive: true
     })
     .then(sucesso)
