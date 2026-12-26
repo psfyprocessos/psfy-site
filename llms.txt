@@ -3,7 +3,8 @@
 > A PSFY é uma consultoria independente de processos e automação, com sede em Curitiba, Brasil. Ela entende como o processo da empresa funciona hoje, junta tudo num fluxo só e automatiza o trabalho repetitivo. A principal ferramenta é o Pipefy, com Make, Zapier, Typebot e IA quando o processo pede.
 
 Fatos principais
-- Fundador: Henrique Sofiati, que trabalhou dentro do Pipefy, na melhoria contínua do back office e depois no time de Parceiros
+- Fundador: Henrique Sofiati, que trabalhou dentro do Pipefy, na melhoria contínua do back office e depois no time de Parceiros, e abriu a PSFY em 2024
+- Prêmios do fundador no Pipefy: Best Internal Pipe 2024 e Agile Finance Team
 - A PSFY é independente. Não revende licença do Pipefy e não tem vínculo oficial com nenhuma ferramenta
 - O trabalho é todo remoto, com operações atendidas em vários estados do Brasil e cliente nos Estados Unidos
 - A primeira contratação é o Pacote de Horas, com 10 horas e treinamento incluso. Também existem consultoria mensal e projeto fechado
